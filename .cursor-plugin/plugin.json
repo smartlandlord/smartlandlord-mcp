@@ -1,0 +1,19 @@
+{
+  "name": "smartlandlord",
+  "description": "Analyze rental property before you buy and manage it afterwards: cash flow, net yield, loans, rent and tenants from your own SmartLandlord account.",
+  "version": "1.0.0",
+  "author": {
+    "name": "SmartLandlord Holdings Limited"
+  },
+  "homepage": "https://www.smartlandlord.net/mcp/",
+  "license": "MIT",
+  "keywords": [
+    "real estate",
+    "rental property",
+    "landlord",
+    "cash flow",
+    "property management",
+    "investing"
+  ],
+  "logo": "assets/logo.png"
+}

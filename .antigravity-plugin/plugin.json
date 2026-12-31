@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "smartlandlord",
+  "displayName": "SmartLandlord",
+  "version": "1.0.0",
+  "description": "Analyze rental property before you buy and manage it afterwards: cash flow, net yield, loans, rent and tenants from your own SmartLandlord account.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Which of my rental properties has the weakest cash flow, and why?",
+    "Analyze this listing as a rental investment before I make an offer",
+    "Show me which rent payments are still open this month"
+  ],
+  "author": {
+    "name": "SmartLandlord Holdings Limited",
+    "url": "https://www.smartlandlord.net"
+  },
+  "homepage": "https://www.smartlandlord.net/mcp/",
+  "license": "MIT",
+  "keywords": [
+    "real estate",
+    "rental property",
+    "landlord",
+    "cash flow",
+    "property management",
+    "investing"
+  ]
+}
