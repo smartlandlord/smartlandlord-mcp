@@ -52,7 +52,7 @@ Add `https://mcp.smartlandlord.net/mcp` as a custom connector or remote MCP serv
 
 ## Permissions
 
-You choose what the app may do when you sign in. Reading and changing data are separate permissions, and every permission to change data starts switched off.
+You choose the permissions when you sign in. The permissions to change data are separate and start switched off. One exception to know: creating a report PDF needs only a read permission, and the PDF is saved in your account.
 
 | The app can, if you allow it | Examples |
 |---|---|
@@ -66,11 +66,12 @@ You choose what the app may do when you sign in. Reading and changing data are s
 
 Some analyses use AI tokens from your SmartLandlord plan.
 
-## Safety
+## What happens when you change data
 
-- Important steps, such as ending a lease or emailing a tenant, show a preview first and need your confirmation.
-- Properties, tenants and payments cannot be deleted through the connection. Unfinished document drafts can be discarded.
-- When you update a value, the new one replaces the old one.
+- Most changes are saved as soon as your AI app calls the tool. The new value replaces the old one, and a new PDF can replace one with the same name.
+- Some tools return a preview first and act on a second call, for example emailing a tenant, ending a tenancy, changing a loan or changing several rents. Your AI app makes both calls.
+- There is no tool to delete properties, tenants or payments. Document drafts can be deleted.
+- PDF links open without a login for 24 hours and can contain tenant data.
 - You can disconnect an app at any time in your SmartLandlord account.
 - This repository contains no scripts or hooks.
 
